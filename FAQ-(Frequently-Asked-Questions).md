@@ -22,11 +22,11 @@
 #### How to open page from the popup in the main window? 
 > You can do it in 2 ways: 
 > - By right clicking on the page in popup window and selecting "Open page in main window"
-> - <kbd>Alt</kbd> + <kbd>Enter</kbd> hotkey (if <kbd>Esc</kbd> hotkey is enabled in extension settings)
+> - By maximising the popup window, either by clicking the "Maximize" titlebar button or by dragging it to the top edge of the screen ([doesn't work](https://bugzilla.mozilla.org/show_bug.cgi?id=1762975) in Firefox)
 > 
 > <details>
 >     <summary>Demonstration</summary>
->     <img src="./screenshots/open-in-main-window.png" />
+>     <img src="https://github.com/emvaized/open-in-popup-window-extension/blob/main/screenshots/open-in-main-window.png?raw=true" />
 > </details>
 
 #### On Mac OS, popup windows do not appear in the fullscreen mode
