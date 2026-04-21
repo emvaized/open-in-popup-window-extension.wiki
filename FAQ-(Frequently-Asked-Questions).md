@@ -70,7 +70,7 @@
 > - [x] Excluding "always on top" windows from "Close popup when normal window is focused" (may not work in Firefox)
 > 
 > #### <img src="http://blog.mozilla.org/design/files/2019/10/Fx-Browser-icon-fullColor.svg" height="16" width="16"/> Firefox-specific features
-> - [x] `Escape` key press during drag-and-drop cancels the "open in popup window" action (_not availble_ in Chrome — https://github.com/emvaized/open-in-popup-window-extension/issues/24#issuecomment-2993699343) 
+> - [x] `Escape` key press during drag-and-drop cancels the "open in popup window" action ([not available](https://github.com/emvaized/open-in-popup-window-extension/issues/24#issuecomment-2993699343) in Chrome) 
 
 ### What additional triggers are available on page? 
 |                     | Links | Images | Selected text |
