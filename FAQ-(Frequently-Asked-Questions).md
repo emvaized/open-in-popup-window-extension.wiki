@@ -71,6 +71,7 @@
 > 
 > #### <img src="http://blog.mozilla.org/design/files/2019/10/Fx-Browser-icon-fullColor.svg" height="16" width="16"/> Firefox-specific features
 > - [x] `Escape` key press during drag-and-drop cancels the "open in popup window" action ([not available](https://github.com/emvaized/open-in-popup-window-extension/issues/24#issuecomment-2993699343) in Chrome) 
+> - [x] Middle click on "Open page in main window" context menu opens it in the background unfocused (as well as holding Ctrl/Shift when clicking)
 
 ### What additional triggers are available on page? 
 |                     | Links | Images | Selected text |
