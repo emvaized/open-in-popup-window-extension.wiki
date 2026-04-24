@@ -21,8 +21,9 @@
 
 ### How to open page from the popup in the main window? 
 > You can do it in 2 ways: 
-> - By right clicking on the page in popup window and selecting "Open page in main window"
 > - By maximising the popup window, either by clicking the "Maximize" titlebar button or by dragging it to the top edge of the screen ([doesn't work](https://bugzilla.mozilla.org/show_bug.cgi?id=1762975) in Firefox)
+> - Using "Open popup window in the main window" keyboard shortcut (default: <kbd>Alt</kbd> + <kbd>Y</kbd>)
+> - By right clicking on the page in popup window and selecting "Open page in main window"
 > 
 > <details>
 >     <summary>Demonstration</summary>
