@@ -81,3 +81,6 @@
 | Long Click          | ✓     | ✓      | ✗             |
 | Double Shift        | ✓     | ✓      | ✓             |
 | Drag & Drop         | ✓     | ✓      | ✓             |
+
+### Popups open on a wrong monitor in Firefox?
+It is possible that your browser hides real screen dimensions of your monitors from websites if [Enhanced Tracker Protection](https://support.mozilla.org/en-US/kb/firefox-protection-against-fingerprinting) is enabled. It might prevent the extension from correctly detecting your screen and calculating the position of the popup window.
