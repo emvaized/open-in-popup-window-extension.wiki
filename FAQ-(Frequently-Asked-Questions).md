@@ -17,7 +17,7 @@
 > - In Firefox, navigate to `about:addons`, click cogwheel icon in top right corner and select "Manage Extension Shortcuts" ([more details](https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox))
 
 ### Will this extension slow down my browser?
-> Open in Popup Window is created to be as lightweight, performant and minimalistic as possible. With built content script being less than 10 KBs, and the overall packed extension being less than 50 KBs, it sticks to these goals quite well. It is so tiny that you won't even notice it's there, up until you need it.    
+> Open in Popup Window is created to be as lightweight, performant and minimalistic as possible. With built content script being less around 10 KBs, and the overall packed extension being around 50 KBs, it sticks to these goals quite well. It is so tiny that you won't even notice it's there, up until you need it.    
 
 ### How to open page from the popup in the main window? 
 > You can do it in 2 ways: 
